@@ -1,7 +1,7 @@
 # trabalho-final-topicos-especiais
 Trabalho final da disciplina Tópicos Especiais em Computação I
 
-0. Crie uma pasta `data` na raiz e cole `water_potability.csv` dentro dela
+0. Copie e cole `water_potability.csv` dentro da pasta `data`
 1. Instalar Python 3.12
 2. Criar ambiente virtual: `py -3.12 -m venv .venv`
 3. Ativar o ambiente virtual: `.venv\Scripts\Activate.ps1`
