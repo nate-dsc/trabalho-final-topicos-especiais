@@ -216,3 +216,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+data/water_potability.csv
+X_*
+y_*
+mlruns
+mlflow.db
